@@ -1,0 +1,17 @@
+Meeting: Engineering Sync
+Date: 2026-03-21
+Participants: Ansh, Priya, Arjun
+
+Priya: We need someone to review the security audit report. It came in yesterday.
+
+Ansh: I can take a look but I'm pretty busy this week with the model training runs.
+
+Arjun: Same, I have the API work.
+
+Priya: Let's figure out the security audit owner offline. Moving on - Ansh please set up the GPU monitoring dashboard by next Monday. That's clear.
+
+Arjun: I'll handle the load testing for the new endpoints, targeting Wednesday.
+
+Priya: Good. The marketing team needs a technical summary of our ML pipeline. Someone from our team needs to write it - whoever has time.
+
+Ansh: Also the intern onboarding checklist needs updating. Not sure who last touched it.

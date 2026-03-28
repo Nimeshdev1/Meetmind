@@ -1,0 +1,19 @@
+Meeting: Sprint Review - Week 12
+Date: 2026-03-20
+Participants: Priya, Rohan, Arjun, Kiran
+
+Priya: We have a serious problem. The payment integration task has been stuck for 48 hours. It was assigned to Arjun but there's been no progress.
+
+Rohan: Arjun is on leave until Monday. Nobody reassigned it.
+
+Priya: This is going to breach our SLA with the client if not done by tomorrow. Kiran, can you take this over?
+
+Kiran: Yes I can pick it up. I'll need the API credentials from Rohan.
+
+Rohan: I'll send those right now.
+
+Priya: Kiran owns the payment integration now. This needs to be done by 5pm tomorrow without fail. Log the handover properly.
+
+Rohan: Also the testing environment setup was supposed to be done by Meera last week - still not done.
+
+Priya: That's another SLA issue. Can someone chase Meera on this?

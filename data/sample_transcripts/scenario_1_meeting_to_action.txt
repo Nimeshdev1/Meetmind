@@ -1,0 +1,23 @@
+Meeting: Q2 Product Planning
+Date: 2026-03-22
+Participants: Ansh, Priya, Rohan, Meera
+
+Priya: Okay let's get started. Rohan, can you give us the product update?
+
+Rohan: Sure. We need to finalize the API design by end of this week. Arjun should handle that since he owns the backend.
+
+Priya: Agreed. Meera, we also need the landing page mockups done before Thursday.
+
+Meera: Got it, I'll have them ready by Wednesday actually.
+
+Rohan: Good. Someone needs to write the release notes for v2.1. I'm not sure who should own that.
+
+Ansh: I can look into the model performance issues we discussed last time. I'll run the benchmarks by Friday.
+
+Priya: Perfect. Also the database migration script needs to be reviewed - Arjun mentioned he'd do it but let's confirm. And we need to update the documentation, not sure who has bandwidth for that.
+
+Rohan: We decided to go with PostgreSQL over MongoDB for the new service. That's final.
+
+Priya: Agreed. We also decided to push the launch date to April 15th.
+
+Ansh: One more thing - we need to set up the CI/CD pipeline. Arjun or Kiran could do this.

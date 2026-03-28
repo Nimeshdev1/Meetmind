@@ -1,0 +1,11 @@
+{
+  "members": [
+    { "name": "Ansh",    "email": "ansh@company.com",    "role": "ML Engineer",       "manager": "Priya" },
+    { "name": "Priya",   "email": "priya@company.com",   "role": "Engineering Lead",  "manager": "Rohan" },
+    { "name": "Rohan",   "email": "rohan@company.com",   "role": "Product Manager",   "manager": "Sneha" },
+    { "name": "Sneha",   "email": "sneha@company.com",   "role": "CTO",               "manager": "" },
+    { "name": "Arjun",   "email": "arjun@company.com",   "role": "Backend Engineer",  "manager": "Priya" },
+    { "name": "Meera",   "email": "meera@company.com",   "role": "Frontend Engineer", "manager": "Priya" },
+    { "name": "Kiran",   "email": "kiran@company.com",   "role": "Data Analyst",      "manager": "Rohan" }
+  ]
+}

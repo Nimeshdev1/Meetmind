@@ -1,0 +1,32 @@
+# Environment — NEVER commit real API keys
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+
+# Data files generated at runtime — don't commit these
+data/audit.db
+data/sent_emails.json
+data/notion_fallback_tasks.json
+
+# VS Code
+.vscode/
+
+# Windows junk
+Thumbs.db
+desktop.ini
+
+# Pytest cache
+.pytest_cache/
+.coverage
+
+# Streamlit cache
+.streamlit/
